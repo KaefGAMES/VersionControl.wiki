@@ -1,7 +1,8 @@
 ## Important Information
 
 Here's an Example (with comments) how the Array of Ores has been build:
- #name,size,freq,rarity,minAT,maxAT,source,source
+
+
 Starting with `Ore` followed by the first bracet `(`
 Now insert the following informations:
 + Name of Ore (example: `COAL_ORE`)
