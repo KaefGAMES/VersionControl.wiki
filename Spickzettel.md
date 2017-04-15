@@ -12,4 +12,6 @@ Now insert the following informations:
 + minAT, maxAT (This means on which `Z-Axis` this Ore could get spawned. Booth has to be an `INT`)
 + Source (This means where or whereupon resource will be placed. Has to be an `MINECRAFT_BLOCK-ID`)
 
+If you're done end this with the closing bracet `)` and go to next line for next ore until you're done. 👍 
+
 `Ore(COAL_ORE,12,20,50,0,64,STONE)`  
