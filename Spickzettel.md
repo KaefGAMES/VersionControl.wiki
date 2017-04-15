@@ -14,4 +14,6 @@ Now insert the following informations:
 
 If you're done end this with the closing bracet `)` and go to next line for next ore until you're done. 👍 
 
+
+*Example for Coal*
 `Ore(COAL_ORE,12,20,50,0,64,STONE)`  
